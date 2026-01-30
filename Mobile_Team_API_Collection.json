@@ -1,0 +1,136 @@
+{
+  "info": {
+    "name": "ePurse Mobile API - For Mobile Team",
+    "description": "Complete API collection for mobile app development",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://192.168.1.26:8001"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/health",
+          "host": ["{{base_url}}"],
+          "path": ["health"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2. Chat with Bot",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"CUST001\",\n  \"message\": \"Hello, I need help with my balance\",\n  \"session_id\": \"session_123\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/chat",
+          "host": ["{{base_url}}"],
+          "path": ["chat"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3. Create Support Ticket",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"CUST001\",\n  \"category\": \"Technical Issue\",\n  \"description\": \"Cannot access my account\",\n  \"priority\": \"HIGH\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/ticket/create",
+          "host": ["{{base_url}}"],
+          "path": ["ticket", "create"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4. Get User Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/tickets/CUST001",
+          "host": ["{{base_url}}"],
+          "path": ["tickets", "CUST001"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "5. Get Ticket Details",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/ticket/TICKET_ID?user_id=CUST001",
+          "host": ["{{base_url}}"],
+          "path": ["ticket", "TICKET_ID"],
+          "query": [
+            {
+              "key": "user_id",
+              "value": "CUST001"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "6. Get Suggestions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/suggestions/CUST001",
+          "host": ["{{base_url}}"],
+          "path": ["suggestions", "CUST001"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "7. Get Chat History",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/history/CUST001?limit=50",
+          "host": ["{{base_url}}"],
+          "path": ["history", "CUST001"],
+          "query": [
+            {
+              "key": "limit",
+              "value": "50"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

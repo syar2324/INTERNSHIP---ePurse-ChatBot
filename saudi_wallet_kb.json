@@ -1,0 +1,3035 @@
+{
+  "metadata": {
+    "version": "6.0 - COMPLETE WITH ALL DOCUMENT STEPS",
+    "last_updated": "2026-01-14",
+    "region": "Saudi Arabia",
+    "currency": "SAR",
+    "language": "English",
+    "application": "Saudi Digital Wallet",
+    "license": "SAMA (Saudi Central Bank)",
+    "total_entities": 8,
+    "total_features": 34,
+    "includes_exact_ui": true,
+    "app_name": "ePurse",
+    "bot_name": "ePurse Assistant",
+    "description": "COMPLETE knowledge base with ALL step-by-step instructions from ePurse document - 100% coverage",
+    "updates": "Added ALL 25 missing step-by-step instructions, complete registration flow, privacy policy flow, all UI elements"
+  },
+  "entities": {
+    "wallet": {
+      "name": "Wallet",
+      "icon": "💰",
+      "description": "Digital wallet for payments, transfers, and balance management",
+      "features": {
+        "scan": {
+          "name": "Scan QR Code",
+          "description": "Scan QR codes to send money or pay merchants",
+          "how_to": [
+            "Tap 'Scan' button on home screen",
+            "Allow camera permission if prompted",
+            "Point camera at QR code",
+            "Code scans automatically",
+            "Merchant/recipient details appear",
+            "Enter payment amount (if not pre-filled)",
+            "Tap 'Pay'",
+            "Confirm with PIN/biometric"
+          ],
+          "limits": {
+            "per_transaction": "15,000 SAR",
+            "daily": "Based on account verification"
+          },
+          "fees": "FREE",
+          "features": [
+            "Scan merchant QR codes",
+            "Scan peer-to-peer QR codes",
+            "Pay instantly",
+            "Flash light for low light",
+            "Scan from gallery image",
+            "Save frequent merchants"
+          ],
+          "faqs": [
+            {
+              "q": "What if QR doesn't scan?",
+              "a": "Ensure good lighting, clean lens, proper distance"
+            },
+            {
+              "q": "Is scanning safe?",
+              "a": "Yes, requires PIN/biometric confirmation"
+            },
+            {
+              "q": "International QR codes?",
+              "a": "Only Saudi-based codes supported"
+            }
+          ],
+          "screen_title": "Scan QR",
+          "ui_elements": [
+            "Camera viewfinder",
+            "QR code scanning frame",
+            "Flash toggle button",
+            "Gallery picker",
+            "Cancel button",
+            "Merchant name display",
+            "Amount entry field",
+            "Pay button"
+          ],
+          "processing_time": "Instant"
+        },
+        "send": {
+          "name": "Send Money",
+          "description": "Transfer money to contacts or mobile numbers instantly",
+          "how_to": [
+            "Tap 'Send' button on home screen",
+            "Enter recipient's mobile number or select from contacts",
+            "Enter amount in SAR",
+            "Add optional message",
+            "Tap 'Review'",
+            "Verify details",
+            "Confirm with PIN or biometric",
+            "Receive instant confirmation"
+          ],
+          "limits": {
+            "per_transaction": "10,000 SAR",
+            "daily_verified": "20,000 SAR",
+            "daily_unverified": "1,000 SAR",
+            "monthly_verified": "100,000 SAR",
+            "monthly_unverified": "5,000 SAR"
+          },
+          "fees": "FREE for all transfers within Saudi Arabia",
+          "processing_time": "Instant (within seconds)",
+          "features": [
+            "Send to mobile number",
+            "Send to saved contacts",
+            "Add personal message",
+            "Schedule future transfers",
+            "Request money from contacts",
+            "Send to multiple recipients"
+          ],
+          "faqs": [
+            {
+              "q": "How long does it take?",
+              "a": "Instant - money arrives within seconds"
+            },
+            {
+              "q": "Can I cancel?",
+              "a": "No, transfers are instant and cannot be reversed"
+            },
+            {
+              "q": "Wrong number sent?",
+              "a": "Contact support immediately at 920-xxx-xxx"
+            }
+          ],
+          "screen_title": "Send Money",
+          "ui_elements": [
+            "Mobile number input field",
+            "Contact picker button",
+            "Amount input field",
+            "Message text area",
+            "Review button",
+            "Send button (green)",
+            "PIN/Biometric confirmation"
+          ]
+        },
+        "receive": {
+          "name": "Receive Money",
+          "description": "Share your QR code or mobile number to receive payments",
+          "how_to": [
+            "Tap 'Receive' button",
+            "Your QR code displays",
+            "Show QR to sender to scan",
+            "OR share QR via WhatsApp/SMS",
+            "OR share your mobile number",
+            "Sender scans/enters details",
+            "You receive instant notification",
+            "Money appears in your wallet"
+          ],
+          "limits": "No limit on receiving money",
+          "fees": "FREE to receive",
+          "features": [
+            "Personal QR code",
+            "Share QR image",
+            "Request specific amount",
+            "Share mobile number",
+            "Receive notifications",
+            "View incoming transactions"
+          ],
+          "faqs": [
+            {
+              "q": "Any fee to receive?",
+              "a": "No, completely free"
+            },
+            {
+              "q": "Get notifications?",
+              "a": "Yes, instant SMS and app notifications"
+            }
+          ],
+          "screen_title": "Receive Money",
+          "ui_elements": [
+            "QR code display",
+            "Share button",
+            "Request amount field",
+            "Mobile number display",
+            "Copy number button"
+          ]
+        },
+        "vouchers": {
+          "name": "Vouchers",
+          "description": "Create, send, and redeem gift vouchers",
+          "how_to": [
+            "Tap 'Vouchers' in wallet section",
+            "Tap 'Create Voucher'",
+            "Enter voucher amount",
+            "Choose design template",
+            "Add personal message",
+            "Add nominee details (optional)",
+            "Review voucher details",
+            "Confirm with PIN",
+            "Share voucher code via SMS/WhatsApp/Email"
+          ],
+          "limits": {
+            "min_amount": "50 SAR",
+            "max_amount": "5,000 SAR per voucher"
+          },
+          "fees": "FREE",
+          "features": [
+            "Create custom vouchers",
+            "Multiple design templates",
+            "Add nominee",
+            "Share digitally",
+            "Track voucher status",
+            "Redeem received vouchers"
+          ],
+          "faqs": [
+            {
+              "q": "Voucher expiry?",
+              "a": "Vouchers expire after 12 months"
+            },
+            {
+              "q": "Can I cancel?",
+              "a": "Yes, unused vouchers can be cancelled and refunded"
+            }
+          ],
+          "screen_title": "Vouchers",
+          "ui_elements": [
+            "Create Voucher button",
+            "Amount input",
+            "Design selector",
+            "Nominee field",
+            "Message box",
+            "Share options"
+          ]
+        },
+        "balance": {
+          "name": "Wallet Balance",
+          "description": "View and manage your wallet balance",
+          "how_to": [
+            "Open ePurse app",
+            "Login with PIN/biometric",
+            "Balance displays on home screen",
+            "Tap balance to see detailed view",
+            "View available balance",
+            "View pending transactions",
+            "Tap 'Transaction History' for full details",
+            "Use filter options to see specific transactions"
+          ],
+          "features": [
+            "Real-time balance",
+            "Available vs pending balance",
+            "Quick balance refresh",
+            "Balance alerts",
+            "Transaction breakdown",
+            "Export statement"
+          ],
+          "faqs": [
+            {
+              "q": "Why is balance pending?",
+              "a": "Some transactions take 1-2 hours to process"
+            },
+            {
+              "q": "Minimum balance required?",
+              "a": "No minimum balance requirement"
+            }
+          ],
+          "screen_title": "Wallet Balance",
+          "ui_elements": [
+            "Balance display (large)",
+            "Refresh button",
+            "Available balance label",
+            "Pending balance label",
+            "View details button",
+            "Transaction history link"
+          ]
+        }
+      }
+    },
+    "bank_cards": {
+      "name": "Bank & Cards",
+      "icon": "🏦",
+      "description": "Banking services, card management, and money transfers",
+      "features": {
+        "cash_in": {
+          "name": "Cash In (Add Money / Load Wallet)",
+          "description": "Add money to your wallet from bank account or card",
+          "how_to": [
+            "Open ePurse app and login",
+            "Tap 'Bank & Cards' on bottom navigation",
+            "Tap 'Cash In' or 'Add Money' button",
+            "Select method: Bank Transfer OR Debit Card OR Cash Deposit",
+            "Enter amount to add (minimum 10 SAR)",
+            "If Bank Transfer: Select your linked bank account from list",
+            "If Debit Card: Enter card number, expiry, CVV",
+            "If Cash Deposit: Note the reference number shown",
+            "Review transaction details carefully",
+            "Tap 'Confirm'",
+            "Enter transaction PIN or use biometric",
+            "Wait for confirmation message",
+            "For Card: Money added instantly",
+            "For Bank: Processing takes 1-2 hours",
+            "For Cash: Visit any authorized agent with reference number",
+            "Check updated balance in your wallet"
+          ],
+          "limits": {
+            "min_amount": "10 SAR",
+            "max_per_transaction_verified": "50,000 SAR",
+            "max_per_transaction_unverified": "5,000 SAR",
+            "daily_limit_verified": "100,000 SAR",
+            "daily_limit_unverified": "10,000 SAR"
+          },
+          "fees": {
+            "bank_transfer": "FREE",
+            "debit_card": "FREE",
+            "credit_card": "2% transaction fee",
+            "cash_deposit": "5 SAR per transaction"
+          },
+          "processing_time": {
+            "card": "Instant",
+            "bank": "1-2 hours",
+            "cash": "Instant after deposit"
+          },
+          "supported_methods": [
+            "Bank Transfer (from linked account)",
+            "Debit Card (Visa, Mastercard, Mada)",
+            "Credit Card (with fee)",
+            "Cash Deposit (authorized agents)",
+            "Payroll Direct Deposit"
+          ],
+          "faqs": [
+            {
+              "q": "Which cards are accepted?",
+              "a": "Visa, Mastercard, and Mada debit/credit cards"
+            },
+            {
+              "q": "Is there a fee?",
+              "a": "FREE for bank transfer and debit cards. 2% fee for credit cards"
+            },
+            {
+              "q": "How long does it take?",
+              "a": "Card is instant, bank transfer takes 1-2 hours"
+            },
+            {
+              "q": "Failed transaction but money deducted?",
+              "a": "Amount will be refunded within 24-48 hours. Contact support if not received"
+            },
+            {
+              "q": "Can I add money from international cards?",
+              "a": "No, only Saudi-issued cards accepted currently"
+            }
+          ],
+          "screen_title": "Add Money",
+          "ui_elements": [
+            "Method selector: Bank/Card/Cash tabs",
+            "Amount input field with SAR symbol",
+            "Bank account dropdown (if linked)",
+            "Card input fields (number, expiry, CVV)",
+            "Save card checkbox",
+            "Reference number display (for cash)",
+            "Transaction limit indicator",
+            "Confirm button (green)",
+            "Cancel button",
+            "PIN/Biometric prompt"
+          ],
+          "error_messages": {
+            "insufficient_limit": "Transaction exceeds your daily limit. Verify account to increase",
+            "card_declined": "Card declined by bank. Check card details or contact your bank",
+            "invalid_card": "Invalid card number. Please check and try again",
+            "network_error": "Connection error. Please try again"
+          }
+        },
+        "cash_out": {
+          "name": "Cash Out (Withdraw Money)",
+          "description": "Withdraw money from wallet to bank account",
+          "how_to": [
+            "Open ePurse app",
+            "Tap 'Bank & Cards' section",
+            "Tap 'Cash Out' or 'Withdraw' button",
+            "Select withdrawal method: Bank Transfer OR ATM Cash",
+            "If Bank Transfer: Select your linked bank account",
+            "If ATM: System generates withdrawal code",
+            "Enter amount to withdraw (minimum 100 SAR)",
+            "Check withdrawal fee if applicable",
+            "Review total amount to be deducted from wallet",
+            "Tap 'Proceed'",
+            "Verify details on confirmation screen",
+            "Enter transaction PIN or biometric",
+            "For Bank: Wait 2-4 hours for processing",
+            "For ATM: Visit any participating ATM within 24 hours",
+            "For ATM: Select 'Cardless Withdrawal'",
+            "For ATM: Enter the code shown in app",
+            "For ATM: Enter amount and collect cash",
+            "Receive confirmation notification",
+            "Check updated wallet balance"
+          ],
+          "limits": {
+            "min_amount": "100 SAR",
+            "max_per_transaction": "5,000 SAR",
+            "daily_limit": "10,000 SAR",
+            "monthly_limit": "50,000 SAR"
+          },
+          "fees": {
+            "bank_transfer": "FREE",
+            "atm_withdrawal": "10 SAR per transaction"
+          },
+          "processing_time": {
+            "bank_transfer": "2-4 hours",
+            "atm_code": "Instant (valid for 24 hours)"
+          },
+          "supported_banks": [
+            "Al Rajhi Bank",
+            "Saudi National Bank (SNB)",
+            "Riyad Bank",
+            "Alinma Bank",
+            "Bank AlJazira",
+            "Saudi Investment Bank",
+            "Bank AlBilad",
+            "All SAMA licensed banks"
+          ],
+          "faqs": [
+            {
+              "q": "How long for money to reach bank?",
+              "a": "Bank transfers process within 2-4 hours during business hours"
+            },
+            {
+              "q": "Which ATMs support cardless withdrawal?",
+              "a": "Most major bank ATMs in Saudi Arabia. Check participating ATMs list in app"
+            },
+            {
+              "q": "Code expired, what to do?",
+              "a": "ATM codes expire after 24 hours. Generate a new code from the app"
+            },
+            {
+              "q": "Can I withdraw to someone else's account?",
+              "a": "No, you can only withdraw to your own verified bank account"
+            },
+            {
+              "q": "Failed but money deducted?",
+              "a": "Money will be returned to wallet within 24 hours if transfer fails"
+            }
+          ],
+          "screen_title": "Withdraw Money",
+          "ui_elements": [
+            "Method tabs: Bank Transfer / ATM",
+            "Bank account selector dropdown",
+            "Amount input field",
+            "Fee display",
+            "Total deduction display",
+            "ATM code display (6-digit)",
+            "Code expiry timer",
+            "Participating ATMs link",
+            "Proceed button",
+            "Transaction history link"
+          ],
+          "atm_instructions": [
+            "Visit any participating ATM",
+            "Select 'Cardless Withdrawal'",
+            "Enter your mobile number",
+            "Enter 6-digit code from app",
+            "Enter withdrawal amount",
+            "Collect cash from ATM",
+            "Keep receipt for records"
+          ]
+        },
+        "link_bank": {
+          "name": "Link Bank Account",
+          "description": "Connect your bank account for seamless transfers",
+          "how_to": [
+            "Go to 'Bank & Cards' section",
+            "Tap 'Link Bank Account'",
+            "Select your bank from list",
+            "Enter IBAN number (starts with SA)",
+            "Enter account holder name (must match ePurse name)",
+            "Upload bank statement or cancelled cheque (optional)",
+            "Tap 'Verify Account'",
+            "System sends small test deposit (1-5 SAR)",
+            "Check your bank account for deposit within 1 hour",
+            "Return to app and enter exact deposit amount",
+            "Tap 'Confirm'",
+            "Account verified and linked successfully",
+            "You can now use it for Cash In/Out"
+          ],
+          "verification_methods": [
+            "Test deposit verification",
+            "Instant verification (selected banks)",
+            "Manual verification (upload documents)"
+          ],
+          "faqs": [
+            {
+              "q": "Which banks can I link?",
+              "a": "All SAMA licensed banks in Saudi Arabia"
+            },
+            {
+              "q": "How long for verification?",
+              "a": "Instant for some banks, 1-24 hours for others"
+            },
+            {
+              "q": "Can I link multiple accounts?",
+              "a": "Yes, you can link up to 5 bank accounts"
+            }
+          ],
+          "screen_title": "Link Bank Account",
+          "ui_elements": [
+            "Bank selector dropdown",
+            "IBAN input field (SA + 22 digits)",
+            "Account name field",
+            "Account type selector",
+            "Upload document button",
+            "Verify button",
+            "Test amount input",
+            "Linked accounts list"
+          ]
+        },
+        "card_transfer": {
+          "name": "Card Transfer",
+          "description": "Transfer money directly to recipient's debit card",
+          "how_to": [
+            "Tap 'Bank & Cards' menu",
+            "Select 'Card Transfer'",
+            "Enter recipient's card number (16 digits)",
+            "System identifies bank from card number",
+            "Enter recipient's name",
+            "Enter transfer amount",
+            "Review transfer fee (if applicable)",
+            "Add optional message",
+            "Tap 'Review Transfer'",
+            "Verify all details carefully",
+            "Confirm with PIN or biometric",
+            "Transfer processes immediately",
+            "Recipient receives money in their card account",
+            "You receive confirmation SMS and app notification",
+            "Transaction appears in your history"
+          ],
+          "limits": {
+            "min_amount": "50 SAR",
+            "max_per_transaction": "5,000 SAR",
+            "daily_limit": "15,000 SAR"
+          },
+          "fees": {
+            "same_bank": "FREE",
+            "different_bank": "5 SAR per transaction"
+          },
+          "processing_time": "Instant to 30 minutes",
+          "supported_cards": [
+            "Mada debit cards",
+            "Visa debit cards",
+            "Mastercard debit cards"
+          ],
+          "faqs": [
+            {
+              "q": "Can I transfer to credit cards?",
+              "a": "No, only debit cards supported"
+            },
+            {
+              "q": "Will recipient know my card number?",
+              "a": "No, only your name will be visible"
+            },
+            {
+              "q": "International cards supported?",
+              "a": "No, only Saudi-issued cards"
+            },
+            {
+              "q": "Wrong card number entered?",
+              "a": "Transfer will fail and money returned to your wallet"
+            }
+          ],
+          "screen_title": "Transfer to Card",
+          "ui_elements": [
+            "Card number input (16 digits)",
+            "Bank name auto-display",
+            "Recipient name field",
+            "Amount input",
+            "Fee display",
+            "Message field (optional)",
+            "Review button",
+            "Recent transfers list"
+          ]
+        }
+      }
+    },
+    "bill_payments": {
+      "name": "Bill Payments",
+      "icon": "💳",
+      "description": "Pay utility bills, mobile recharges, and donations",
+      "features": {
+        "bills": {
+          "name": "Bill Payment",
+          "description": "Pay electricity, water, internet, and other utility bills",
+          "how_to": [
+            "Open ePurse app",
+            "Tap 'Bill Payments' from home screen or menu",
+            "Select bill category: Electricity / Water / Internet / Telecom / Government Services",
+            "If first time: Tap 'Add New Biller'",
+            "Select service provider from list",
+            "Enter your account number or customer ID",
+            "Enter your mobile number for OTP",
+            "System fetches your bill details automatically",
+            "Review bill amount, due date, and details",
+            "If bill not fetched: Enter amount manually",
+            "Tap 'Pay Bill'",
+            "Verify payment details",
+            "Confirm with PIN or biometric",
+            "Payment processes instantly",
+            "Receive payment confirmation",
+            "Receipt saved in app and sent via SMS",
+            "Biller updates account within 24 hours",
+            "Set up auto-pay for future bills (optional)"
+          ],
+          "bill_categories": {
+            "electricity": [
+              "Saudi Electricity Company (SEC)",
+              "Regional providers"
+            ],
+            "water": [
+              "National Water Company (NWC)",
+              "Local water authorities"
+            ],
+            "telecom": [
+              "STC (Saudi Telecom Company)",
+              "Mobily",
+              "Zain",
+              "Virgin Mobile",
+              "Lebara"
+            ],
+            "internet": [
+              "STC Fiber",
+              "Mobily Fiber",
+              "Zain Fiber",
+              "Other ISPs"
+            ],
+            "government": [
+              "Traffic fines (Absher)",
+              "Municipality fees",
+              "Visa fees",
+              "Passport fees"
+            ]
+          },
+          "limits": {
+            "min_amount": "10 SAR",
+            "max_per_transaction": "10,000 SAR",
+            "no_daily_limit": true
+          },
+          "fees": "FREE for all bill payments",
+          "processing_time": "Instant",
+          "features_list": [
+            "Auto-fetch bill amount",
+            "Save billers for quick access",
+            "Schedule recurring payments",
+            "Payment reminders",
+            "Payment history",
+            "Download receipts",
+            "Share receipts via WhatsApp/Email",
+            "Multiple bill payment in one transaction"
+          ],
+          "faqs": [
+            {
+              "q": "When will biller receive payment?",
+              "a": "Payment is instant. Biller account updates within 24 hours"
+            },
+            {
+              "q": "Can I pay someone else's bill?",
+              "a": "Yes, enter their account number and pay"
+            },
+            {
+              "q": "What if bill amount is wrong?",
+              "a": "Contact biller to verify. App shows amount from biller's system"
+            },
+            {
+              "q": "Can I get refund if paid wrong bill?",
+              "a": "Contact the biller directly. ePurse cannot reverse bill payments"
+            },
+            {
+              "q": "Paid but service still disconnected?",
+              "a": "Wait 24 hours for biller to update. Contact biller if issue persists"
+            }
+          ],
+          "screen_title": "Bill Payments",
+          "ui_elements": [
+            "Category selector tabs",
+            "Add New Biller button",
+            "Saved billers list",
+            "Biller search bar",
+            "Account number input",
+            "Fetch bill button",
+            "Bill amount display",
+            "Due date display",
+            "Pay button",
+            "Auto-pay toggle",
+            "Payment history tab"
+          ],
+          "auto_pay_setup": [
+            "After successful payment, tap 'Enable Auto-Pay'",
+            "Set payment date (before due date)",
+            "Set payment frequency (monthly/quarterly)",
+            "Review auto-pay details",
+            "Confirm setup",
+            "Receive notification before each auto-payment",
+            "Sufficient balance required or auto-pay skipped"
+          ]
+        },
+        "airtime": {
+          "name": "Airtime & Data",
+          "description": "Recharge mobile balance and buy data packages",
+          "how_to": [
+            "Tap 'Airtime & Data' in Bill Payments",
+            "Enter mobile number (yours or someone else's)",
+            "System detects operator automatically (STC/Mobily/Zain/Virgin)",
+            "Select recharge type: Prepaid Balance OR Data Package",
+            "For Balance: Select amount (20/50/100/200 SAR or custom)",
+            "For Data: Select package (1GB/5GB/10GB/Unlimited)",
+            "Review amount and operator",
+            "Tap 'Recharge'",
+            "Confirm with PIN",
+            "Recharge applied instantly",
+            "Receive confirmation SMS",
+            "Check balance by dialing operator code"
+          ],
+          "supported_operators": [
+            "STC (Saudi Telecom)",
+            "Mobily",
+            "Zain KSA",
+            "Virgin Mobile",
+            "Lebara"
+          ],
+          "recharge_options": {
+            "quick_amounts": ["20 SAR", "50 SAR", "100 SAR", "200 SAR", "500 SAR"],
+            "custom_amount": "10-1000 SAR"
+          },
+          "limits": {
+            "min_amount": "10 SAR",
+            "max_amount": "1,000 SAR per transaction"
+          },
+          "fees": "FREE",
+          "processing_time": "Instant (within 30 seconds)",
+          "faqs": [
+            {
+              "q": "How quickly is balance added?",
+              "a": "Instantly within 30 seconds"
+            },
+            {
+              "q": "Can I recharge international numbers?",
+              "a": "No, only Saudi numbers supported"
+            },
+            {
+              "q": "Recharge failed but money deducted?",
+              "a": "Refund automatic within 24 hours"
+            }
+          ],
+          "screen_title": "Mobile Recharge",
+          "ui_elements": [
+            "Mobile number input",
+            "Operator logo display",
+            "Balance/Data tabs",
+            "Quick amount buttons",
+            "Custom amount input",
+            "Package selector",
+            "Recharge button"
+          ]
+        },
+        "donate": {
+          "name": "Donate",
+          "description": "Make charitable donations to verified organizations",
+          "how_to": [
+            "Tap 'Donate' in Bill Payments section",
+            "Browse list of verified charities",
+            "Use search to find specific organization",
+            "Select charity/cause",
+            "Read about the organization and cause",
+            "Select donation type: One-time OR Monthly recurring",
+            "Enter donation amount (minimum 10 SAR)",
+            "Add optional dedication message",
+            "Choose if anonymous or show your name",
+            "Review donation details",
+            "Tap 'Donate Now'",
+            "Confirm with PIN",
+            "Receive donation receipt",
+            "Receipt can be used for tax purposes",
+            "Certificate sent via email"
+          ],
+          "verified_categories": [
+            "Health & Medical",
+            "Education",
+            "Poverty Relief",
+            "Disaster Relief",
+            "Animal Welfare",
+            "Environmental",
+            "Children & Youth",
+            "Elderly Care"
+          ],
+          "limits": {
+            "min_amount": "10 SAR",
+            "no_maximum": true
+          },
+          "fees": "FREE (100% goes to charity)",
+          "tax_benefits": "Donations may be tax deductible. Consult tax advisor",
+          "faqs": [
+            {
+              "q": "How do I know charity is verified?",
+              "a": "All charities verified by SAMA and display verification badge"
+            },
+            {
+              "q": "Can I get tax receipt?",
+              "a": "Yes, receipt sent via email immediately"
+            },
+            {
+              "q": "Monthly donation cancel?",
+              "a": "Yes, cancel anytime from subscription settings"
+            }
+          ],
+          "screen_title": "Donate",
+          "ui_elements": [
+            "Charity list with logos",
+            "Search bar",
+            "Category filters",
+            "Verification badge",
+            "One-time/Monthly toggle",
+            "Amount input",
+            "Anonymous checkbox",
+            "Donate button"
+          ]
+        }
+      }
+    },
+    "profile": {
+      "name": "Profile",
+      "icon": "👤",
+      "description": "Manage your profile, nominees, and account details",
+      "features": {
+        "profile_details": {
+          "name": "Profile Details",
+          "description": "View and update your personal information",
+          "how_to": [
+            "Tap 'Profile' icon in bottom navigation",
+            "View your profile summary at top",
+            "To edit: Tap 'Edit Profile' button",
+            "Update editable fields: Phone number, Email, Address",
+            "Non-editable fields: Name, ID number, Date of birth (require support)",
+            "Upload new profile picture if desired",
+            "Review changes carefully",
+            "Tap 'Save Changes'",
+            "Enter PIN to confirm",
+            "Changes saved successfully",
+            "Some changes may require re-verification",
+            "Check email for verification link if needed"
+          ],
+          "editable_fields": [
+            "Mobile number (requires OTP verification)",
+            "Email address (requires verification)",
+            "Home address",
+            "Profile picture",
+            "Preferred language",
+            "Notification preferences"
+          ],
+          "non_editable_fields": [
+            "Full name",
+            "Date of birth",
+            "ID number",
+            "Nationality",
+            "Gender"
+          ],
+          "faqs": [
+            {
+              "q": "How to change name?",
+              "a": "Name changes require contacting support with legal documents"
+            },
+            {
+              "q": "Change mobile number?",
+              "a": "Yes, OTP sent to both old and new numbers for verification"
+            },
+            {
+              "q": "Update ID document?",
+              "a": "Contact support to update expired ID documents"
+            }
+          ],
+          "screen_title": "My Profile",
+          "ui_elements": [
+            "Profile picture with edit icon",
+            "Name display",
+            "Account type badge",
+            "Verification status",
+            "Edit Profile button",
+            "Account ID",
+            "Member since date",
+            "Form fields for editable info",
+            "Save Changes button"
+          ]
+        },
+        "add_nominee": {
+          "name": "Add Nominee",
+          "description": "Add beneficiaries for your account",
+          "how_to": [
+            "Go to 'Profile' section",
+            "Scroll to 'Nominees' section",
+            "Tap 'Add Nominee' button",
+            "Enter nominee's full name",
+            "Enter nominee's mobile number (05XXXXXXXX)",
+            "Enter nominee's father's name",
+            "Select relationship (spouse/parent/child/sibling/friend)",
+            "Select province from dropdown",
+            "Select district from dropdown",
+            "Enter village name",
+            "Select country from dropdown",
+            "Enter complete address",
+            "Review nominee details",
+            "Tap 'Submit'",
+            "Confirm with PIN",
+            "Nominee added successfully",
+            "Nominee will receive notification SMS/Email",
+            "Maximum 5 nominees allowed"
+          ],
+          "required_info": [
+            "Full name",
+            "Mobile number (05XXXXXXXX format)",
+            "Father's name",
+            "Relationship",
+            "Province",
+            "District",
+            "Village",
+            "Country",
+            "Full address"
+          ],
+          "allocation_rules": [
+            "Total allocation must equal 100%",
+            "Minimum 10% per nominee",
+            "You can have 1-5 nominees",
+            "Allocations can be changed anytime"
+          ],
+          "faqs": [
+            {
+              "q": "Can I remove a nominee?",
+              "a": "Yes, go to nominee list and tap remove. Confirm with PIN"
+            },
+            {
+              "q": "What happens to my balance?",
+              "a": "In case of account holder's demise, nominees can claim allocated percentage after verification"
+            },
+            {
+              "q": "Will nominee have access to my account?",
+              "a": "No, nominees have no access to your account while you're active"
+            },
+            {
+              "q": "Can I change allocation later?",
+              "a": "Yes, edit nominees anytime from profile section"
+            }
+          ],
+          "screen_title": "Add Nominee",
+          "ui_elements": [
+            "Add Nominee button",
+            "Nominee list with cards",
+            "Full name input field",
+            "Mobile number input (05XXXXXXXX)",
+            "Father's name input",
+            "Relationship dropdown",
+            "Province dropdown",
+            "District dropdown",
+            "Village input field",
+            "Country dropdown",
+            "Full address text area",
+            "Submit button",
+            "Edit/Delete icons"
+          ]
+        },
+        "update_nominee": {
+          "name": "Update Nominee",
+          "description": "Update existing nominee information",
+          "how_to": [
+            "Go to 'Profile' section",
+            "Scroll to 'Nominees' section",
+            "Tap on the nominee you want to update",
+            "Tap 'Edit' or 'Update Nominee' button",
+            "Update nominee's full name (if needed)",
+            "Update nominee's mobile number (05XXXXXXXX)",
+            "Update nominee's father's name",
+            "Update relationship (spouse/parent/child/sibling/friend)",
+            "Update province from dropdown",
+            "Update district from dropdown",
+            "Update village name",
+            "Update country from dropdown",
+            "Update complete address",
+            "Review updated nominee details",
+            "Tap 'Update' or 'Save Changes'",
+            "Confirm with PIN",
+            "Nominee updated successfully",
+            "Nominee will receive notification SMS/Email about update"
+          ],
+          "required_info": [
+            "Full name",
+            "Mobile number (05XXXXXXXX format)",
+            "Father's name",
+            "Relationship",
+            "Province",
+            "District",
+            "Village",
+            "Country",
+            "Full address"
+          ],
+          "allocation_rules": [
+            "Total allocation must equal 100%",
+            "Minimum 10% per nominee",
+            "You can have 1-5 nominees",
+            "Allocations can be changed anytime"
+          ],
+          "faqs": [
+            {
+              "q": "Can I change nominee details?",
+              "a": "Yes, go to nominee list, tap on nominee, and update details. Confirm with PIN"
+            },
+            {
+              "q": "Will nominee be notified of changes?",
+              "a": "Yes, nominee receives SMS/Email notification when details are updated"
+            },
+            {
+              "q": "Can I change allocation later?",
+              "a": "Yes, edit nominees anytime from profile section"
+            },
+            {
+              "q": "How many times can I update?",
+              "a": "No limit, you can update nominee information as many times as needed"
+            }
+          ],
+          "screen_title": "Update Nominee",
+          "ui_elements": [
+            "Nominee details card",
+            "Edit/Update button",
+            "Full name input field",
+            "Mobile number input (05XXXXXXXX)",
+            "Father's name input",
+            "Relationship dropdown",
+            "Province dropdown",
+            "District dropdown",
+            "Village input field",
+            "Country dropdown",
+            "Full address text area",
+            "Update/Save Changes button",
+            "Cancel button"
+          ]
+        },
+        "account_details": {
+          "name": "Account Details",
+          "description": "View your account information and verification status",
+          "how_to": [
+            "Open 'Profile' section",
+            "Tap 'Account Details'",
+            "View account type (Individual/Corporate)",
+            "View account status (Active/Pending/Suspended)",
+            "Check verification level (Basic/Verified/Premium)",
+            "View transaction limits for your level",
+            "See linked bank accounts",
+            "View registered devices",
+            "Check security settings status",
+            "View account creation date",
+            "See last login details",
+            "Tap 'Upgrade Account' to increase limits",
+            "Follow upgrade instructions if needed"
+          ],
+          "account_types": [
+            "PrePaid Individual",
+            "PrePaid Student",
+            "PrePaid Senior Citizen",
+            "PrePaid Salary",
+            "Corporate"
+          ],
+          "verification_levels": {
+            "basic": {
+              "requirements": "Mobile number only",
+              "limits": "1,000 SAR daily"
+            },
+            "verified": {
+              "requirements": "ID verification + address proof",
+              "limits": "20,000 SAR daily"
+            },
+            "premium": {
+              "requirements": "Full KYC + bank account",
+              "limits": "100,000 SAR daily"
+            }
+          },
+          "faqs": [
+            {
+              "q": "How to upgrade verification level?",
+              "a": "Tap 'Upgrade Account' and submit required documents"
+            },
+            {
+              "q": "What is account ID?",
+              "a": "Unique identifier for your account, share it for support inquiries"
+            },
+            {
+              "q": "Why is my account suspended?",
+              "a": "Contact support immediately. Could be security issue or document verification"
+            }
+          ],
+          "screen_title": "Account Details",
+          "ui_elements": [
+            "Account type badge",
+            "Status indicator",
+            "Verification level progress bar",
+            "Limits summary card",
+            "Account ID with copy button",
+            "Creation date",
+            "Last login info",
+            "Upgrade button",
+            "Linked accounts section",
+            "Security status section"
+          ]
+        },
+        "qr_code": {
+          "name": "Personal QR Code",
+          "description": "Your unique QR code for receiving payments",
+          "how_to": [
+            "Open 'Profile' section",
+            "Tap 'My QR Code'",
+            "Your personal QR code displays",
+            "Show this to anyone who wants to pay you",
+            "OR tap 'Share' to send via WhatsApp/SMS/Email",
+            "OR tap 'Download' to save image",
+            "For specific amount: Tap 'Request Amount'",
+            "Enter amount and generate new QR",
+            "Share amount-specific QR code",
+            "Sender scans and pays directly"
+          ],
+          "features_list": [
+            "Static QR (no amount)",
+            "Dynamic QR (with amount)",
+            "Share via multiple channels",
+            "Download as image",
+            "Print QR code",
+            "Display on second screen",
+            "Request specific amounts"
+          ],
+          "faqs": [
+            {
+              "q": "Does QR code expire?",
+              "a": "No, your personal QR is permanent"
+            },
+            {
+              "q": "Can I customize QR?",
+              "a": "No, QR is system-generated for security"
+            },
+            {
+              "q": "Safe to share publicly?",
+              "a": "Yes, QR can only receive money, not send"
+            }
+          ],
+          "screen_title": "My QR Code",
+          "ui_elements": [
+            "Large QR code display",
+            "Your name below QR",
+            "Share button",
+            "Download button",
+            "Request amount field",
+            "Generate new QR button",
+            "Brightness slider"
+          ]
+        }
+      }
+    },
+    "security": {
+      "name": "Security",
+      "icon": "🔒",
+      "description": "Security settings and authentication management",
+      "features": {
+        "mfa": {
+          "name": "Multi-Factor Authentication",
+          "description": "Add extra security layer to your account",
+          "how_to": [
+            "Go to 'Settings' or 'Security' section",
+            "Tap 'Multi-Factor Authentication'",
+            "View current MFA status (Enabled/Disabled)",
+            "To enable: Tap 'Enable MFA'",
+            "Choose MFA method: SMS OTP OR Authenticator App",
+            "For SMS: Verify your mobile number",
+            "For Authenticator: Scan QR code with Google Authenticator or similar app",
+            "App generates 6-digit code",
+            "Enter code to verify setup",
+            "Save backup codes (very important)",
+            "Store backup codes securely",
+            "Tap 'Confirm'",
+            "MFA enabled successfully",
+            "From now on, login requires: Password/PIN + OTP",
+            "To disable: Enter current OTP and confirm"
+          ],
+          "mfa_methods": [
+            "SMS OTP (to registered mobile)",
+            "Authenticator App (Google Authenticator, Microsoft Authenticator)",
+            "Email OTP (backup method)",
+            "Backup codes (for emergency access)"
+          ],
+          "backup_codes": [
+            "10 single-use codes generated",
+            "Download and store securely",
+            "Use if phone lost or app unavailable",
+            "Each code works only once",
+            "Generate new codes anytime"
+          ],
+          "faqs": [
+            {
+              "q": "Lost phone with authenticator?",
+              "a": "Use backup codes. Contact support if codes also lost"
+            },
+            {
+              "q": "Can I use both SMS and app?",
+              "a": "Yes, you can enable multiple methods"
+            },
+            {
+              "q": "MFA required for all transactions?",
+              "a": "No, only for login. Transactions use PIN/biometric"
+            },
+            {
+              "q": "Disable MFA temporarily?",
+              "a": "Not recommended. Contact support if absolutely necessary"
+            }
+          ],
+          "screen_title": "Multi-Factor Authentication",
+          "ui_elements": [
+            "MFA status toggle",
+            "Method selector",
+            "QR code for authenticator",
+            "OTP input field",
+            "Backup codes display",
+            "Download codes button",
+            "Trusted devices list",
+            "Emergency access link"
+          ],
+          "security_tips": [
+            "Never share OTP codes",
+            "Store backup codes offline",
+            "Use authenticator app for best security",
+            "Don't disable MFA unless necessary",
+            "Review trusted devices regularly"
+          ]
+        },
+        "pin": {
+          "name": "Transaction PIN",
+          "description": "Set and manage your 4-6 digit transaction PIN",
+          "how_to": [
+            "Go to 'Settings' > 'Security'",
+            "Tap 'Change Transaction PIN'",
+            "Enter current PIN",
+            "Enter new PIN (4-6 digits)",
+            "Re-enter new PIN to confirm",
+            "PINs must match",
+            "Avoid simple patterns (1234, 0000, etc.)",
+            "Avoid DOB or mobile number",
+            "Tap 'Update PIN'",
+            "Verify with OTP sent to mobile",
+            "Enter OTP",
+            "PIN changed successfully",
+            "Use new PIN for next transaction",
+            "Forgot PIN: Tap 'Forgot PIN' and verify via OTP"
+          ],
+          "pin_requirements": [
+            "4-6 digits only",
+            "No letters or special characters",
+            "Cannot be sequential (1234)",
+            "Cannot be repeated (1111)",
+            "Should not match mobile or DOB",
+            "Must be different from last 3 PINs"
+          ],
+          "forgot_pin_process": [
+            "Tap 'Forgot PIN' on login",
+            "Verify identity via OTP",
+            "Answer security question",
+            "Create new PIN",
+            "Confirm new PIN",
+            "PIN reset successful"
+          ],
+          "faqs": [
+            {
+              "q": "How many times can I try wrong PIN?",
+              "a": "5 attempts. Account locks after 5 wrong tries"
+            },
+            {
+              "q": "Account locked, what now?",
+              "a": "Wait 30 minutes or reset PIN via OTP"
+            },
+            {
+              "q": "Can I use biometric instead?",
+              "a": "Yes, enable fingerprint/face ID in settings as alternative"
+            },
+            {
+              "q": "Change PIN how often?",
+              "a": "Recommended to change every 3-6 months"
+            }
+          ],
+          "screen_title": "Transaction PIN",
+          "ui_elements": [
+            "Current PIN input",
+            "New PIN input",
+            "Confirm PIN input",
+            "PIN strength indicator",
+            "Show/Hide PIN toggle",
+            "Update PIN button",
+            "Forgot PIN link",
+            "Biometric alternative option"
+          ]
+        },
+        "best_practices": {
+          "name": "Security Best Practices",
+          "description": "Tips and guidelines to keep your account secure",
+          "how_to": [
+            "Read security guidelines in app",
+            "Enable all recommended security features",
+            "Set strong transaction PIN",
+            "Enable Multi-Factor Authentication",
+            "Enable biometric login",
+            "Review account activity regularly",
+            "Set up transaction alerts",
+            "Never share PIN or OTP with anyone",
+            "Keep app updated to latest version",
+            "Use secure internet connection (avoid public WiFi for transactions)",
+            "Review trusted devices monthly",
+            "Report suspicious activity immediately",
+            "Logout from shared devices",
+            "Enable auto-lock in app settings"
+          ],
+          "security_checklist": [
+            "✓ MFA enabled",
+            "✓ Biometric login enabled",
+            "✓ Transaction alerts ON",
+            "✓ Strong PIN (not 1234 or DOB)",
+            "✓ Email verified",
+            "✓ Phone verified",
+            "✓ Trusted devices reviewed",
+            "✓ No suspicious activity",
+            "✓ App up to date",
+            "✓ Auto-lock enabled"
+          ],
+          "warning_signs": [
+            "Unknown transactions",
+            "Login from unknown devices",
+            "Failed login attempts",
+            "Changed profile details you didn't make",
+            "Missing money",
+            "Suspicious OTPs received",
+            "Unable to login suddenly"
+          ],
+          "immediate_actions_if_compromised": [
+            "Change PIN immediately",
+            "Logout all devices",
+            "Contact support hotline: 920-xxx-xxx",
+            "Freeze account temporarily",
+            "Review recent transactions",
+            "File police report if fraud",
+            "Update password and security questions",
+            "Check linked bank accounts"
+          ],
+          "faqs": [
+            {
+              "q": "Is ePurse safe to use?",
+              "a": "Yes, uses bank-level encryption and licensed by SAMA"
+            },
+            {
+              "q": "What if phone is stolen?",
+              "a": "Call support immediately to freeze account. Login from another device and change PIN"
+            },
+            {
+              "q": "Can someone hack my account?",
+              "a": "Very difficult with MFA and PIN. Never share your credentials"
+            },
+            {
+              "q": "App asking for password in email?",
+              "a": "PHISHING! ePurse never asks for password via email. Report to support"
+            }
+          ],
+          "screen_title": "Security Tips",
+          "ui_elements": [
+            "Security score indicator",
+            "Checklist with status",
+            "Warning alerts section",
+            "Quick action buttons",
+            "Emergency contact",
+            "Report issue button",
+            "Security articles link",
+            "Video tutorials"
+          ],
+          "dos_and_donts": {
+            "dos": [
+              "Use unique PIN",
+              "Enable MFA",
+              "Update app regularly",
+              "Review transactions weekly",
+              "Use official app only",
+              "Verify URLs before clicking",
+              "Lock phone with password",
+              "Use secure WiFi"
+            ],
+            "donts": [
+              "Never share PIN",
+              "Never share OTP",
+              "Don't use public WiFi for transactions",
+              "Don't save PIN in phone",
+              "Don't click suspicious links",
+              "Don't install modified apps",
+              "Don't share screenshots with sensitive info",
+              "Don't ignore security warnings"
+            ]
+          }
+        }
+      }
+    },
+    "transactions": {
+      "name": "Transactions",
+      "icon": "📊",
+      "description": "View transaction history, receipts, and manage disputes",
+      "features": {
+        "history": {
+          "name": "Transaction History",
+          "description": "View all your past transactions with search and filters",
+          "how_to": [
+            "Tap 'Transactions' in bottom navigation",
+            "All transactions display in chronological order (newest first)",
+            "Tap any transaction to view full details",
+            "Use search bar to find specific transaction",
+            "Apply filters: Date range, Transaction type, Amount range, Status",
+            "For date filter: Select start and end date",
+            "For type filter: Select Send/Receive/Bill/Top-up/Withdraw",
+            "For amount filter: Set min and max amount",
+            "For status filter: Success/Pending/Failed",
+            "Tap 'Apply Filters'",
+            "View filtered results",
+            "Tap 'Export' to download statement",
+            "Choose format: PDF or Excel",
+            "Select date range for export",
+            "Statement downloads or sent to email",
+            "Clear filters to see all transactions again"
+          ],
+          "transaction_details_shown": [
+            "Transaction ID",
+            "Date and time",
+            "Transaction type",
+            "Amount (debit/credit)",
+            "Recipient/sender name",
+            "Status (success/pending/failed)",
+            "Payment method",
+            "Reference number",
+            "Notes/message",
+            "Receipt (downloadable)"
+          ],
+          "filter_options": {
+            "date_range": [
+              "Today",
+              "Last 7 days",
+              "Last 30 days",
+              "Last 3 months",
+              "Last 6 months",
+              "Last year",
+              "Custom range"
+            ],
+            "transaction_types": [
+              "All",
+              "Money Sent",
+              "Money Received",
+              "Bill Payments",
+              "Top Up (Cash In)",
+              "Withdrawals (Cash Out)",
+              "Refunds",
+              "Vouchers"
+            ],
+            "status": [
+              "All",
+              "Successful",
+              "Pending",
+              "Failed",
+              "Refunded"
+            ]
+          },
+          "export_formats": [
+            "PDF statement",
+            "Excel spreadsheet",
+            "CSV file"
+          ],
+          "faqs": [
+            {
+              "q": "How far back can I see transactions?",
+              "a": "All transactions from account opening are available"
+            },
+            {
+              "q": "Can I delete transaction history?",
+              "a": "No, history cannot be deleted for security and regulatory compliance"
+            },
+            {
+              "q": "Transaction not showing?",
+              "a": "Refresh the page. If still missing, contact support with details"
+            },
+            {
+              "q": "Wrong transaction description?",
+              "a": "Transaction details come from recipient. Contact them or support"
+            }
+          ],
+          "screen_title": "Transaction History",
+          "ui_elements": [
+            "Search bar",
+            "Filter button with badge (active filters count)",
+            "Transaction cards/list",
+            "Transaction type icon",
+            "Amount with +/- indicator",
+            "Date display",
+            "Status badge",
+            "Export button",
+            "Load more button",
+            "Pull to refresh"
+          ]
+        },
+        "receipts": {
+          "name": "Transaction Receipts",
+          "description": "Download and share transaction receipts",
+          "how_to": [
+            "Open 'Transaction History'",
+            "Tap on any transaction",
+            "Transaction details page opens",
+            "Scroll down to find 'Receipt' section",
+            "Tap 'View Receipt'",
+            "Digital receipt displays with all details",
+            "To download: Tap 'Download' button",
+            "Receipt saves to your device as PDF",
+            "To share: Tap 'Share' button",
+            "Choose sharing method: WhatsApp, Email, SMS, etc.",
+            "For email: Enter recipient email and send",
+            "For print: Tap 'Print' option (if supported)",
+            "Receipt includes: Date, amount, recipient, transaction ID, QR code"
+          ],
+          "receipt_includes": [
+            "ePurse logo and branding",
+            "Receipt number",
+            "Transaction date and time",
+            "Transaction ID (unique)",
+            "Your name and account",
+            "Recipient name and account",
+            "Amount in SAR",
+            "Transaction type",
+            "Status",
+            "Reference number",
+            "Verification QR code",
+            "Support contact information",
+            "Terms and conditions footer"
+          ],
+          "receipt_uses": [
+            "Proof of payment",
+            "Expense tracking",
+            "Tax documentation",
+            "Dispute resolution",
+            "Reimbursement claims",
+            "Personal records"
+          ],
+          "faqs": [
+            {
+              "q": "Can I get receipt for old transactions?",
+              "a": "Yes, receipts available for all transactions"
+            },
+            {
+              "q": "Recipient asking for proof?",
+              "a": "Share receipt via WhatsApp or email"
+            },
+            {
+              "q": "Receipt has wrong amount?",
+              "a": "Receipt shows actual transaction. If amount wrong, contact support"
+            },
+            {
+              "q": "Can I edit receipt?",
+              "a": "No, receipts are system-generated and tamper-proof"
+            }
+          ],
+          "screen_title": "Receipt",
+          "ui_elements": [
+            "Receipt preview (PDF style)",
+            "Download button",
+            "Share button",
+            "Print button",
+            "QR code for verification",
+            "All transaction details",
+            "Watermark for authenticity"
+          ]
+        },
+        "disputes": {
+          "name": "Transaction Disputes",
+          "description": "Report issues and dispute incorrect transactions",
+          "how_to": [
+            "Go to 'Transaction History'",
+            "Find the problematic transaction",
+            "Tap on transaction to open details",
+            "Tap 'Report Issue' or 'Dispute' button",
+            "Select dispute reason from list",
+            "Choose: Unauthorized transaction / Wrong amount / Service not received / Duplicate charge / Other",
+            "Provide detailed description (minimum 50 characters)",
+            "Attach supporting documents/screenshots if available",
+            "Tap 'Upload Evidence' to add files",
+            "Review dispute details",
+            "Tap 'Submit Dispute'",
+            "Dispute ticket created with unique ID",
+            "Receive confirmation SMS and email",
+            "Investigation starts immediately",
+            "Response within 3-5 business days",
+            "Check dispute status in 'My Disputes' section",
+            "Provide additional info if requested",
+            "Receive resolution notification",
+            "If approved: Refund processed to wallet",
+            "If rejected: Detailed explanation provided with appeal option"
+          ],
+          "dispute_reasons": [
+            "Unauthorized transaction (account compromised)",
+            "Wrong amount charged",
+            "Service/product not received",
+            "Duplicate transaction",
+            "Payment made but failed notification",
+            "Refund not received",
+            "Incorrect recipient",
+            "Technical glitch",
+            "Other (describe in detail)"
+          ],
+          "required_information": [
+            "Transaction ID",
+            "Dispute reason",
+            "Detailed description",
+            "Expected resolution",
+            "Supporting evidence (optional but recommended)",
+            "Contact preference for updates"
+          ],
+          "evidence_types": [
+            "Screenshots of error messages",
+            "Communication with merchant/recipient",
+            "Bank statements",
+            "Photos of issue",
+            "Order confirmations",
+            "Delivery receipts",
+            "Previous correspondence"
+          ],
+          "investigation_process": [
+            "Dispute received and ticket created",
+            "Initial review (within 24 hours)",
+            "Investigation team assigned",
+            "Evidence reviewed",
+            "Merchant/recipient contacted (if applicable)",
+            "Additional information requested (if needed)",
+            "Decision made",
+            "Customer notified",
+            "Resolution implemented"
+          ],
+          "timelines": {
+            "acknowledgment": "Within 24 hours",
+            "initial_review": "1-2 business days",
+            "investigation": "3-5 business days",
+            "resolution": "5-10 business days (complex cases may take longer)"
+          },
+          "possible_outcomes": [
+            "Full refund to wallet",
+            "Partial refund",
+            "Dispute rejected with explanation",
+            "Issue resolved by merchant directly",
+            "Further investigation required",
+            "Escalated to senior team"
+          ],
+          "faqs": [
+            {
+              "q": "How long does dispute take?",
+              "a": "Most disputes resolved within 5-10 business days"
+            },
+            {
+              "q": "Can I cancel dispute?",
+              "a": "Yes, if resolved directly with merchant, close dispute from app"
+            },
+            {
+              "q": "Dispute rejected, what next?",
+              "a": "You can appeal within 30 days with additional evidence"
+            },
+            {
+              "q": "Will I get refund?",
+              "a": "Only if investigation finds transaction genuinely incorrect"
+            },
+            {
+              "q": "Can I call about dispute?",
+              "a": "Yes, call support with dispute ID for status update"
+            }
+          ],
+          "screen_title": "Dispute Transaction",
+          "ui_elements": [
+            "Report Issue button",
+            "Dispute reason dropdown",
+            "Description text area",
+            "Upload evidence button",
+            "File attachments list",
+            "Submit button",
+            "My Disputes tab",
+            "Dispute status tracker",
+            "Chat with support option",
+            "Appeal button (if rejected)"
+          ],
+          "tips_for_successful_dispute": [
+            "Act quickly - dispute within 30 days",
+            "Provide clear, detailed description",
+            "Attach all relevant evidence",
+            "Be honest and accurate",
+            "Respond promptly if info requested",
+            "Keep all communication records",
+            "Check spam for dispute emails",
+            "Note your dispute ID for reference"
+          ]
+        }
+      }
+    },
+    "support": {
+      "name": "Support",
+      "icon": "💬",
+      "description": "Get help and support for any issues",
+      "features": {
+        "contact_methods": {
+          "name": "Contact Support",
+          "description": "Multiple ways to reach our support team",
+          "how_to": [
+            "Open app menu",
+            "Tap 'Help & Support'",
+            "Choose contact method based on urgency and preference",
+            "For Chat: Tap 'Live Chat' and wait for agent (usually under 2 min)",
+            "For Phone: Tap 'Call Support' - automatically dials hotline",
+            "For Email: Tap 'Email Us' - form opens pre-filled with your account info",
+            "For WhatsApp: Tap 'WhatsApp' - opens WhatsApp with support number",
+            "For urgent issues: Use phone call or live chat",
+            "For general queries: Email or WhatsApp works fine",
+            "Prepare account ID and transaction details before contacting",
+            "Follow support agent instructions",
+            "Save ticket number for reference"
+          ],
+          "available_channels": [
+            {
+              "method": "Live Chat",
+              "availability": "24/7",
+              "response_time": "Under 2 minutes",
+              "best_for": "Quick questions, immediate help"
+            },
+            {
+              "method": "Phone Support",
+              "number": "920-xxx-xxx",
+              "availability": "24/7",
+              "response_time": "Immediate",
+              "best_for": "Urgent issues, account lockouts, fraud"
+            },
+            {
+              "method": "Email",
+              "address": "support@epurse.sa",
+              "availability": "24/7",
+              "response_time": "Within 24 hours",
+              "best_for": "Detailed inquiries, document submission"
+            },
+            {
+              "method": "WhatsApp",
+              "number": "+966-5x-xxx-xxxx",
+              "availability": "8 AM - 10 PM",
+              "response_time": "Within 30 minutes",
+              "best_for": "Casual queries, screenshots sharing"
+            },
+            {
+              "method": "Twitter",
+              "handle": "@ePurseSA",
+              "availability": "9 AM - 6 PM",
+              "response_time": "Within 2 hours",
+              "best_for": "Public inquiries, quick updates"
+            }
+          ],
+          "before_contacting": [
+            "Check FAQs first (might have instant answer)",
+            "Note your account ID",
+            "Have transaction details ready if needed",
+            "Take screenshots of error messages",
+            "Check your internet connection",
+            "Try logging out and back in",
+            "Ensure app is updated"
+          ],
+          "information_to_provide": [
+            "Account ID or registered mobile",
+            "Transaction ID (if applicable)",
+            "Date and time of issue",
+            "Description of problem",
+            "Error messages seen",
+            "Screenshots or evidence",
+            "Steps you've already tried"
+          ],
+          "faqs": [
+            {
+              "q": "Is support really 24/7?",
+              "a": "Yes, phone and chat available 24/7. Other channels have specific hours"
+            },
+            {
+              "q": "Do I get same agent always?",
+              "a": "No, but your case history is visible to all agents"
+            },
+            {
+              "q": "Can I escalate issue?",
+              "a": "Yes, ask agent to escalate if not resolved satisfactorily"
+            },
+            {
+              "q": "Support in Arabic?",
+              "a": "Yes, all channels available in Arabic and English"
+            }
+          ],
+          "screen_title": "Contact Support",
+          "ui_elements": [
+            "Contact method cards with icons",
+            "Quick action buttons",
+            "Phone dial button",
+            "Chat now button",
+            "Email form",
+            "WhatsApp link",
+            "Social media links",
+            "Office locations map"
+          ]
+        },
+        "common_issues": {
+          "name": "Common Issues & Solutions",
+          "description": "Quick fixes for frequent problems",
+          "how_to": [
+            "Open 'Help & Support'",
+            "Tap 'Common Issues' or 'Troubleshooting'",
+            "Browse categories: Login / Transactions / Verification / Technical",
+            "Tap on your issue category",
+            "Read list of common problems",
+            "Tap on problem that matches yours",
+            "Step-by-step solution displays",
+            "Follow each step carefully",
+            "If solution works: Tap 'Solved'",
+            "If doesn't work: Tap 'Still Need Help'",
+            "Connect to support agent directly"
+          ],
+          "categories": {
+            "login_issues": [
+              {
+                "problem": "Forgot PIN",
+                "solution": [
+                  "Tap 'Forgot PIN' on login screen",
+                  "Verify with OTP to mobile",
+                  "Create new PIN",
+                  "Login with new PIN"
+                ]
+              },
+              {
+                "problem": "Account locked after wrong PIN attempts",
+                "solution": [
+                  "Wait 30 minutes for automatic unlock",
+                  "OR reset PIN via OTP immediately",
+                  "Verify identity with OTP",
+                  "Set new PIN"
+                ]
+              },
+              {
+                "problem": "Not receiving OTP",
+                "solution": [
+                  "Check mobile signal strength",
+                  "Wait 2 minutes and try again",
+                  "Check if number blocked SMS from short codes",
+                  "Try 'Resend OTP'",
+                  "Contact your telecom provider",
+                  "Use email OTP alternative"
+                ]
+              }
+            ],
+            "transaction_issues": [
+              {
+                "problem": "Transaction failed but money deducted",
+                "solution": [
+                  "Don't panic - this is temporary",
+                  "Amount will be reversed within 24-48 hours",
+                  "Check transaction history for refund",
+                  "If not reversed in 48 hours, contact support",
+                  "Keep transaction reference number"
+                ]
+              },
+              {
+                "problem": "Transaction pending for long time",
+                "solution": [
+                  "Bank transfers take 1-2 hours",
+                  "Inter-bank transfers may take up to 24 hours",
+                  "Check transaction status in history",
+                  "If pending over 24 hours, contact support",
+                  "Have transaction ID ready"
+                ]
+              },
+              {
+                "problem": "Wrong recipient received money",
+                "solution": [
+                  "Contact recipient immediately to request return",
+                  "Cannot reverse instant transfers automatically",
+                  "File dispute in Transaction History",
+                  "Support will attempt recovery",
+                  "Process may take 5-10 days",
+                  "Not guaranteed if recipient uncooperative"
+                ]
+              }
+            ],
+            "verification_issues": [
+              {
+                "problem": "ID verification failed",
+                "solution": [
+                  "Ensure ID photo is clear and not blurred",
+                  "All corners of ID must be visible",
+                  "Good lighting required",
+                  "No glare or shadows",
+                  "ID must be valid and not expired",
+                  "Retry with better quality photo",
+                  "If still fails, contact support"
+                ]
+              },
+              {
+                "problem": "Selfie verification not working",
+                "solution": [
+                  "Ensure face clearly visible",
+                  "Remove glasses/hat/mask",
+                  "Good lighting on face",
+                  "Look directly at camera",
+                  "Face fits in circle guide",
+                  "Try different location with better light"
+                ]
+              }
+            ],
+            "technical_issues": [
+              {
+                "problem": "App crashing or freezing",
+                "solution": [
+                  "Force close app completely",
+                  "Clear app cache in phone settings",
+                  "Restart your phone",
+                  "Update app to latest version",
+                  "If on old phone, may need phone upgrade",
+                  "Uninstall and reinstall app (last resort)"
+                ]
+              },
+              {
+                "problem": "Cannot update app",
+                "solution": [
+                  "Check internet connection",
+                  "Ensure enough phone storage (500MB free)",
+                  "Try updating via WiFi not mobile data",
+                  "Clear Play Store/App Store cache",
+                  "Restart phone and try again"
+                ]
+              },
+              {
+                "problem": "Biometric not working",
+                "solution": [
+                  "Ensure fingerprint/face registered in phone settings",
+                  "Clean fingerprint sensor",
+                  "Re-register fingerprint in phone",
+                  "Try using PIN as alternative",
+                  "Toggle biometric off and on in app settings"
+                ]
+              }
+            ]
+          },
+          "faqs": [
+            {
+              "q": "Tried all solutions, still not working?",
+              "a": "Contact support with details of steps you tried"
+            },
+            {
+              "q": "Can support access my account to fix?",
+              "a": "Yes, with your permission and verification"
+            },
+            {
+              "q": "How to prevent issues?",
+              "a": "Keep app updated, stable internet, follow security practices"
+            }
+          ],
+          "screen_title": "Troubleshooting",
+          "ui_elements": [
+            "Category cards with icons",
+            "Search bar for issues",
+            "Problem list",
+            "Expandable solutions",
+            "Step-by-step guides",
+            "Video tutorials",
+            "Solved/Not Solved buttons",
+            "Contact support button"
+          ]
+        },
+        "operating_hours": {
+          "name": "Operating Hours",
+          "description": "Service availability and working hours",
+          "how_to": [
+            "Open 'Help & Support'",
+            "Tap 'Operating Hours' or scroll down",
+            "View complete schedule for all services",
+            "Check specific service you need",
+            "Note timezone (Saudi Arabia Time - GMT+3)",
+            "Plan your support request accordingly"
+          ],
+          "service_hours": {
+            "app_services": {
+              "availability": "24/7",
+              "note": "All app features available round the clock"
+            },
+            "live_chat_support": {
+              "availability": "24/7",
+              "response_time": "Under 2 minutes"
+            },
+            "phone_support": {
+              "availability": "24/7",
+              "number": "920-xxx-xxx",
+              "note": "Emergency and urgent issues anytime"
+            },
+            "email_support": {
+              "availability": "24/7 submission",
+              "response": "Within 24 hours",
+              "email": "support@epurse.sa"
+            },
+            "whatsapp_support": {
+              "availability": "8:00 AM - 10:00 PM daily",
+              "response": "Within 30 minutes during hours"
+            },
+            "social_media": {
+              "availability": "9:00 AM - 6:00 PM (Sun-Thu)",
+              "response": "Within 2 hours during hours",
+              "platforms": "Twitter, Facebook"
+            },
+            "branch_offices": {
+              "availability": "9:00 AM - 5:00 PM (Sun-Thu)",
+              "closed": "Friday, Saturday, Public holidays",
+              "appointment": "Required for visit"
+            }
+          },
+          "public_holidays": [
+            "Eid Al-Fitr (3 days)",
+            "Eid Al-Adha (4 days)",
+            "Saudi National Day (September 23)",
+            "Other government-declared holidays"
+          ],
+          "ramadan_hours": {
+            "branch_offices": "10:00 AM - 3:00 PM",
+            "other_services": "No change - remain 24/7"
+          },
+          "faqs": [
+            {
+              "q": "Can I transact during holidays?",
+              "a": "Yes, app works 24/7 including holidays"
+            },
+            {
+              "q": "Support available on Friday?",
+              "a": "Yes, phone and chat support available. Offices closed"
+            },
+            {
+              "q": "Best time to contact support?",
+              "a": "Mornings (9-11 AM) usually have shortest wait times"
+            }
+          ],
+          "screen_title": "Operating Hours",
+          "ui_elements": [
+            "Service hours table",
+            "Current status indicator",
+            "Holiday calendar",
+            "Time zone display",
+            "Quick contact buttons",
+            "Branch locations map"
+          ]
+        }
+      }
+    },
+    "registration": {
+      "name": "Registration & KYC",
+      "icon": "📝",
+      "description": "Complete account registration and verification process",
+      "features": {
+        "user_registration": {
+          "name": "User Registration",
+          "description": "Create your ePurse account - Step by step guide",
+          "how_to": [
+            "Download ePurse app from Play Store or App Store",
+            "Open the app",
+            "On the login screen, tap 'Register' button",
+            "Enter your mobile number (Saudi number required)",
+            "Enter your email address",
+            "Tap 'Send OTP'",
+            "Check your registered mobile for 4-digit OTP",
+            "On 'Enter OTP' screen, enter the 4-digit OTP in provided boxes",
+            "After entering all 4 digits, tap 'Verify OTP' button",
+            "If OTP correct: Proceed to next step",
+            "If OTP wrong: Try again or tap 'Resend OTP'",
+            "OTP valid for 5 minutes only"
+          ],
+          "requirements": [
+            "Saudi mobile number (05xxxxxxxx format)",
+            "Valid email address",
+            "Must be 18+ years old",
+            "Saudi resident or citizen"
+          ],
+          "faqs": [
+            {
+              "q": "OTP not received?",
+              "a": "Wait 2 minutes, check signal, tap Resend OTP"
+            },
+            {
+              "q": "Can I use foreign number?",
+              "a": "No, Saudi mobile number required for registration"
+            },
+            {
+              "q": "Email already registered?",
+              "a": "Use different email or recover existing account"
+            }
+          ],
+          "screen_title": "Register",
+          "ui_elements": [
+            "Mobile number input field",
+            "Email input field",
+            "Send OTP button",
+            "OTP input boxes (4 digits)",
+            "Verify OTP button",
+            "Resend OTP link",
+            "Timer countdown (5:00)"
+          ]
+        },
+        "privacy_policy": {
+          "name": "Privacy Policy Acceptance",
+          "description": "Read and accept privacy policy and terms",
+          "how_to": [
+            "After OTP verification, Privacy Policy screen displays",
+            "Carefully read the Privacy Policy text displayed on screen",
+            "Scroll through entire policy",
+            "Read Terms and Conditions",
+            "Understand data usage and rights",
+            "Tick the checkbox labelled 'I have read and agree to the Privacy Policy'",
+            "Checkbox must be checked to proceed",
+            "Tap the 'ACCEPT' button",
+            "Once accepted, you proceed to next registration step",
+            "You cannot use app without accepting policy"
+          ],
+          "policy_covers": [
+            "Data collection practices",
+            "How your information is used",
+            "Data sharing with third parties",
+            "Security measures",
+            "Your privacy rights",
+            "Cookie usage",
+            "Contact information for privacy concerns",
+            "Updates to policy"
+          ],
+          "important_points": [
+            "ePurse complies with Saudi data protection laws",
+            "Your data is encrypted and secure",
+            "Data shared only with SAMA-approved entities",
+            "You can request data deletion",
+            "Policy updates notify you via email",
+            "You can withdraw consent (account will be closed)"
+          ],
+          "faqs": [
+            {
+              "q": "Must I accept to use app?",
+              "a": "Yes, acceptance mandatory to proceed"
+            },
+            {
+              "q": "Can I decline?",
+              "a": "Yes, but you cannot create account"
+            },
+            {
+              "q": "Where to read full policy?",
+              "a": "Available in app and on website www.epurse.sa/privacy"
+            },
+            {
+              "q": "Can I change my mind later?",
+              "a": "Yes, but account will be closed if you withdraw consent"
+            }
+          ],
+          "screen_title": "Privacy Policy",
+          "ui_elements": [
+            "Privacy Policy heading",
+            "Scrollable policy text",
+            "Checkbox with label",
+            "ACCEPT button (enabled only when checkbox ticked)",
+            "DECLINE button",
+            "View full policy link",
+            "Download PDF link"
+          ],
+          "policy_sections": [
+            "1. Information We Collect",
+            "2. How We Use Your Information",
+            "3. Data Security",
+            "4. Sharing With Third Parties",
+            "5. Your Rights",
+            "6. Cookies and Tracking",
+            "7. Changes to Policy",
+            "8. Contact Us"
+          ]
+        },
+        "customer_type": {
+          "name": "Customer Type Selection",
+          "description": "Choose between Individual or Corporate account",
+          "how_to": [
+            "After accepting Privacy Policy, Customer Type selection appears",
+            "Read the options carefully",
+            "Select 'Individual' if: You are opening account for personal use, single user managing own wallet and transactions",
+            "Select 'Corporate' if: Opening account for company/organization, used for business-related transactions",
+            "Tap your choice",
+            "Confirmation screen shows selected type",
+            "Review your selection",
+            "Tap 'Continue' to proceed",
+            "For Corporate: Additional documents required later",
+            "For Individual: Standard KYC process continues"
+          ],
+          "individual_account": {
+            "description": "For personal use by single individual",
+            "requirements": [
+              "Personal ID (eNID/NID/Passport/Visa)",
+              "Personal mobile number",
+              "Personal email",
+              "Proof of address",
+              "Personal bank account (optional)"
+            ],
+            "benefits": [
+              "Quick registration",
+              "Standard transaction limits",
+              "Personal wallet management",
+              "Simple KYC process"
+            ]
+          },
+          "corporate_account": {
+            "description": "For companies and organizations",
+            "requirements": [
+              "Company registration documents",
+              "Commercial registration number (CR)",
+              "Authorized signatory ID",
+              "Company mobile number",
+              "Company email",
+              "Company address proof",
+              "Board resolution (for companies)",
+              "Trade license"
+            ],
+            "benefits": [
+              "Higher transaction limits",
+              "Multi-user access (optional)",
+              "Corporate reporting",
+              "Bulk operations",
+              "API access (request basis)"
+            ],
+            "additional_steps": [
+              "Upload company documents",
+              "Verify commercial registration",
+              "Authorized signatory verification",
+              "Business KYC process"
+            ]
+          },
+          "faqs": [
+            {
+              "q": "Can I change type later?",
+              "a": "No, you'll need to create new account. Contact support for migration"
+            },
+            {
+              "q": "Freelancer - which type?",
+              "a": "Individual if no company registration. Corporate if registered company"
+            },
+            {
+              "q": "Corporate limits higher?",
+              "a": "Yes, corporate accounts have higher transaction limits"
+            }
+          ],
+          "screen_title": "Account Type Selection",
+          "ui_elements": [
+            "Two option cards: Individual and Corporate",
+            "Individual card with icon and description",
+            "Corporate card with icon and description",
+            "Selection indicator",
+            "Continue button",
+            "Back button"
+          ]
+        },
+        "account_type": {
+          "name": "Account Type Selection (PrePaid Options)",
+          "description": "Choose specific prepaid account variant",
+          "how_to": [
+            "After Customer Type, select specific PrePaid account type",
+            "Four options available: Individual / Student / Senior Citizen / Salary",
+            "Read each option's description",
+            "PrePaid Individual: General-purpose prepaid for anyone",
+            "PrePaid Student: For students with controlled usage",
+            "PrePaid Senior Citizen: For seniors with simplified interface",
+            "PrePaid Salary: Linked to employment/payroll",
+            "Tap your choice",
+            "Review selected type",
+            "Tap 'Continue'",
+            "Proceed to ID verification"
+          ],
+          "prepaid_types": {
+            "prepaid_individual": {
+              "description": "General-purpose prepaid account",
+              "choose_if": [
+                "You are an individual user",
+                "Want standard features",
+                "General purpose usage"
+              ],
+              "features": [
+                "Full feature access",
+                "Standard limits",
+                "No special requirements"
+              ]
+            },
+            "prepaid_student": {
+              "description": "For students with special features",
+              "choose_if": [
+                "You are a student",
+                "Need controlled/limited usage",
+                "Want student benefits"
+              ],
+              "features": [
+                "Parental controls (optional)",
+                "Student discounts",
+                "Lower transaction limits",
+                "Educational expense tracking"
+              ],
+              "requirements": [
+                "Student ID",
+                "University/school enrollment proof"
+              ]
+            },
+            "prepaid_senior": {
+              "description": "Simplified for senior citizens",
+              "choose_if": [
+                "You are 60+ years old",
+                "Want simplified interface",
+                "Need assistance features"
+              ],
+              "features": [
+                "Larger fonts",
+                "Simplified navigation",
+                "Voice guidance",
+                "Dedicated support",
+                "Medical bill payments priority"
+              ],
+              "requirements": [
+                "Age proof (60+ years)"
+              ]
+            },
+            "prepaid_salary": {
+              "description": "Linked to employment/payroll",
+              "choose_if": [
+                "Receive salary through platform",
+                "Account linked to employment",
+                "Used for payroll"
+              ],
+              "features": [
+                "Salary direct deposit",
+                "Expense categorization",
+                "Employer benefits integration",
+                "Higher limits"
+              ],
+              "requirements": [
+                "Employer partnership with ePurse",
+                "Employment letter",
+                "Salary certificate"
+              ]
+            }
+          },
+          "faqs": [
+            {
+              "q": "Can I switch prepaid type?",
+              "a": "Contact support to request change with relevant documents"
+            },
+            {
+              "q": "Student type requires proof?",
+              "a": "Yes, student ID or enrollment letter required"
+            },
+            {
+              "q": "Senior account different UI?",
+              "a": "Yes, larger text, simplified menus, voice assistance"
+            }
+          ],
+          "screen_title": "Select Account Type",
+          "ui_elements": [
+            "Four account type cards",
+            "Each with icon and description",
+            "Feature highlights",
+            "Selection radio buttons",
+            "Continue button"
+          ]
+        },
+        "id_type_selection": {
+          "name": "KYC Document Selection",
+          "description": "Choose ID document type for verification",
+          "how_to": [
+            "Select your ID document type from 4 options",
+            "Select 'eNID' if: You have digitally issued national ID, want faster electronic verification",
+            "Select 'NID' if: You have physical national identity card",
+            "Select 'Passport' if: Using internationally recognized identity document",
+            "Select 'Visa' if: You are foreign national/resident, identity requires visa documentation",
+            "Tap your document type",
+            "Proceed to document upload screen",
+            "Follow specific instructions for your document type"
+          ],
+          "id_types": {
+            "enid": {
+              "name": "eNID (Electronic National ID)",
+              "description": "Digital national ID issued by government",
+              "choose_if": [
+                "Have digitally issued national ID",
+                "Want fastest verification",
+                "Saudi citizen with eNID"
+              ],
+              "verification_process": [
+                "Enter eNID number",
+                "System verifies with government database",
+                "Instant verification (if details match)",
+                "No document upload needed"
+              ],
+              "processing_time": "Instant (few seconds)"
+            },
+            "nid": {
+              "name": "NID (National Identity Card)",
+              "description": "Physical national identity card",
+              "choose_if": [
+                "Have physical ID card",
+                "Saudi citizen",
+                "Don't have eNID"
+              ],
+              "required_uploads": [
+                "NID front photo",
+                "NID back photo"
+              ],
+              "photo_requirements": [
+                "Clear and readable",
+                "All corners visible",
+                "No glare or blur",
+                "Valid and not expired"
+              ],
+              "processing_time": "1-24 hours"
+            },
+            "passport": {
+              "name": "Passport",
+              "description": "International passport",
+              "choose_if": [
+                "Using international identity document",
+                "Foreign national in Saudi Arabia",
+                "Don't have Saudi ID"
+              ],
+              "required_uploads": [
+                "Passport front page (with photo)",
+                "Passport back page",
+                "Selfie for face matching"
+              ],
+              "processing_time": "1-48 hours"
+            },
+            "visa": {
+              "name": "Visa",
+              "description": "Visa documentation for foreign residents",
+              "choose_if": [
+                "Foreign national/resident",
+                "Identity requires visa",
+                "Working/living in Saudi Arabia"
+              ],
+              "required_uploads": [
+                "Visa page from passport",
+                "Iqama (if available)",
+                "Passport photo page"
+              ],
+              "processing_time": "2-48 hours"
+            }
+          },
+          "faqs": [
+            {
+              "q": "Which ID is fastest?",
+              "a": "eNID is instant. Others take 1-48 hours"
+            },
+            {
+              "q": "Can I use expired passport?",
+              "a": "No, all documents must be valid and not expired"
+            },
+            {
+              "q": "Multiple documents allowed?",
+              "a": "No, choose one primary ID type"
+            }
+          ],
+          "screen_title": "Select ID Type",
+          "ui_elements": [
+            "Four ID type cards",
+            "Each with icon and description",
+            "Selection radio buttons",
+            "Continue button",
+            "Help text for each type"
+          ]
+        },
+        "passport_upload": {
+          "name": "Passport Upload Process",
+          "description": "Upload passport images for verification",
+          "how_to": [
+            "On passport upload screen, see two sections: Front and Back",
+            "For Passport Front:",
+            "Locate the 'Passport Number' field",
+            "Enter your valid passport number exactly as printed",
+            "Ensure no spelling mistakes or extra spaces",
+            "Tap 'Passport (Front)' upload section",
+            "Choose one option: Capture photo using camera OR Upload from gallery",
+            "If Camera: Hold passport flat, good lighting, all corners visible",
+            "If Gallery: Select clear image of front page",
+            "Ensure image is: Clear and readable, Not blurred or cropped, All passport details visible",
+            "Review captured/selected image",
+            "Retake if quality poor",
+            "For Passport Back:",
+            "Tap 'Passport (Back)' upload section",
+            "Capture or upload back side of passport",
+            "Ensure all information visible and readable",
+            "Both front and back images mandatory",
+            "Next: Selfie/Face Capture (if prompted):",
+            "App may request selfie for eKYC",
+            "Ensure: Good lighting, Face clearly visible, No masks/hats/sunglasses",
+            "Look directly at camera",
+            "Face fits in circle guide",
+            "Capture selfie",
+            "Review all uploaded images",
+            "Tap 'Submit' to continue",
+            "Processing begins (1-48 hours)"
+          ],
+          "passport_number_format": [
+            "Check passport for exact format",
+            "Usually 8-9 characters",
+            "May have letters and numbers",
+            "Enter exactly as shown"
+          ],
+          "image_requirements": {
+            "clarity": "High resolution, not blurry",
+            "lighting": "Good natural or white light, no shadows",
+            "angle": "Flat, straight-on view",
+            "coverage": "All four corners visible",
+            "background": "Plain background preferred",
+            "size": "Maximum 10MB per image"
+          },
+          "selfie_requirements": {
+            "lighting": "Face well-lit, no harsh shadows",
+            "expression": "Neutral expression, eyes open",
+            "accessories": "No glasses, hats, masks, or face coverings",
+            "position": "Face centered in circle",
+            "background": "Plain background",
+            "quality": "Clear focus on face"
+          },
+          "common_upload_errors": [
+            {
+              "error": "Image blurry",
+              "solution": "Hold phone steady, use good light, retake"
+            },
+            {
+              "error": "Passport corners cut off",
+              "solution": "Move camera farther back to capture full passport"
+            },
+            {
+              "error": "Glare on passport",
+              "solution": "Avoid direct light, tilt passport slightly"
+            },
+            {
+              "error": "Image too dark",
+              "solution": "Use better lighting or increase phone brightness"
+            },
+            {
+              "error": "Face not recognized in selfie",
+              "solution": "Remove glasses, better lighting, look at camera"
+            }
+          ],
+          "faqs": [
+            {
+              "q": "Can I edit image after upload?",
+              "a": "Yes, tap edit button before submitting"
+            },
+            {
+              "q": "Selfie doesn't match passport photo?",
+              "a": "Normal aging acceptable. Major differences may require manual review"
+            },
+            {
+              "q": "Upload failed, what to do?",
+              "a": "Check internet, reduce image size, try again"
+            },
+            {
+              "q": "How long for verification?",
+              "a": "Passport verification takes 1-48 hours"
+            }
+          ],
+          "screen_title": "Upload Passport",
+          "ui_elements": [
+            "Passport number input field",
+            "Front upload card with camera icon",
+            "Back upload card with camera icon",
+            "Camera/Gallery selection",
+            "Image preview thumbnails",
+            "Edit/Retake buttons",
+            "Selfie capture circle guide",
+            "Submit button",
+            "Help tips"
+          ]
+        },
+        "personal_information": {
+          "name": "Personal Information",
+          "description": "Enter personal details as per ID document",
+          "how_to": [
+            "Fill in all personal information fields carefully",
+            "First Name: Enter exactly as on ID document",
+            "Last Name/Surname: Enter exactly as on ID document",
+            "Date of Birth: Tap calendar icon, select your DOB, ensure matches ID document",
+            "Place of Birth: Tap dropdown, select from list",
+            "ID Number: Enter printed on your passport/ID, no spaces or special characters unless specified",
+            "Issue Date: Select date when ID was issued, use calendar for accuracy",
+            "Expiry Date: Select expiry date of ID, ensure ID is valid and not expired",
+            "Gender: Tap field, choose from dropdown",
+            "Marital Status: Tap field, select current status",
+            "Religion: Tap dropdown, select from options",
+            "Category: Choose applicable category",
+            "Father's Name: Enter full name as in official ID documents",
+            "Disability: Choose 'No Disability' or applicable option",
+            "Qualification: Select highest completed qualification",
+            "Carefully review ALL entered details",
+            "Ensure information matches government-issued ID",
+            "Tap 'NEXT' button at bottom",
+            "Proceed to address information"
+          ],
+          "required_fields": {
+            "first_name": "As per ID",
+            "last_name": "As per ID",
+            "date_of_birth": "Must be 18+",
+            "place_of_birth": "City/country",
+            "id_number": "From your ID document",
+            "issue_date": "ID issue date",
+            "expiry_date": "Must be valid",
+            "gender": "Male/Female/Other",
+            "marital_status": "Single/Married/Divorced/Widowed",
+            "religion": "From dropdown list",
+            "category": "General/SC/ST/OBC",
+            "father_name": "Full name",
+            "disability": "Yes/No/Type",
+            "qualification": "Education level"
+          },
+          "validation_rules": [
+            "All fields mandatory",
+            "Names: Letters only, no numbers",
+            "Dates: Valid dates only, DOB must be 18+ years",
+            "ID Number: Format varies by ID type",
+            "Father's Name: Letters and spaces only",
+            "Data must match ID document exactly"
+          ],
+          "faqs": [
+            {
+              "q": "Name spelling different on ID?",
+              "a": "Use EXACT spelling from ID, even if different from usual"
+            },
+            {
+              "q": "Under 18 years old?",
+              "a": "Cannot register. Must be 18+ for account"
+            },
+            {
+              "q": "Father's name not in English?",
+              "a": "Transliterate to English as close as possible"
+            },
+            {
+              "q": "Made mistake, how to correct?",
+              "a": "Use back button to go back and edit"
+            }
+          ],
+          "screen_title": "Personal Information",
+          "ui_elements": [
+            "First name input field",
+            "Last name input field",
+            "Date of birth date picker",
+            "Place of birth dropdown",
+            "ID number input",
+            "Issue date picker",
+            "Expiry date picker",
+            "Gender dropdown",
+            "Marital status dropdown",
+            "Religion dropdown",
+            "Category dropdown",
+            "Father's name input",
+            "Disability dropdown",
+            "Qualification dropdown",
+            "Next button",
+            "Back button"
+          ]
+        },
+        "financial_information": {
+          "name": "Financial Information",
+          "description": "Provide income and source of funds details",
+          "how_to": [
+            "Enter your PAN number if applicable (tax ID)",
+            "If no PAN: Enter reason (NRI/Minor/Not Applicable)",
+            "Select employment type from dropdown: Salaried/Self-Employed/Business/Student/Retired/Homemaker/Other",
+            "Enter monthly income range",
+            "Select income source: Salary/Business/Investments/Inheritance/Savings/Other",
+            "If employed: Enter company name",
+            "If business: Enter business type and registration",
+            "Provide additional source of funds if multiple",
+            "All information kept confidential",
+            "Used for regulatory compliance only",
+            "Review entered information",
+            "Tap 'Next' to continue"
+          ],
+          "required_fields": {
+            "pan_number": "Tax ID if applicable",
+            "employment_type": "Your work status",
+            "monthly_income": "Income range in SAR",
+            "income_source": "Primary source",
+            "company_name": "If employed",
+            "business_type": "If self-employed"
+          },
+          "income_ranges": [
+            "Below 3,000 SAR",
+            "3,000 - 5,000 SAR",
+            "5,000 - 10,000 SAR",
+            "10,000 - 20,000 SAR",
+            "20,000 - 50,000 SAR",
+            "Above 50,000 SAR"
+          ],
+          "employment_types": [
+            "Salaried Employee",
+            "Self-Employed/Freelancer",
+            "Business Owner",
+            "Student",
+            "Retired/Pension",
+            "Homemaker",
+            "Unemployed",
+            "Other"
+          ],
+          "income_sources": [
+            "Employment Salary",
+            "Business Income",
+            "Investment Returns",
+            "Rental Income",
+            "Inheritance",
+            "Savings",
+            "Family Support",
+            "Other"
+          ],
+          "faqs": [
+            {
+              "q": "Why need financial info?",
+              "a": "Regulatory requirement for KYC compliance and AML"
+            },
+            {
+              "q": "Is this information secure?",
+              "a": "Yes, encrypted and used only for compliance"
+            },
+            {
+              "q": "No income, what to enter?",
+              "a": "Select 'No Income' or source as 'Family Support'"
+            },
+            {
+              "q": "Multiple income sources?",
+              "a": "Select primary source, mention others in notes"
+            }
+          ],
+          "screen_title": "Financial Information",
+          "ui_elements": [
+            "PAN number input",
+            "Employment type dropdown",
+            "Income range dropdown",
+            "Income source dropdown",
+            "Company name input (conditional)",
+            "Business type input (conditional)",
+            "Additional notes field",
+            "Next button"
+          ]
+        },
+        "address_information": {
+          "name": "Address Verification",
+          "description": "Enter and verify your residential address",
+          "how_to": [
+            "Enter your complete residential address",
+            "Address Line 1: House/Building number, Street name",
+            "Address Line 2: Area/Locality (optional)",
+            "City: Select or enter city name",
+            "State/Province: Select from dropdown",
+            "Country: Saudi Arabia (pre-filled)",
+            "Postal Code/Pincode: Enter 5-digit code",
+            "Address Type: Select Permanent or Current",
+            "Proof of Address: Upload document",
+            "Accepted proofs: Utility bill (electricity/water), Bank statement, Rental agreement, Government letter",
+            "Document must show: Your name, Current address, Date (within 3 months)",
+            "Upload clear image/PDF",
+            "Review address carefully",
+            "Tap 'Next'",
+            "Address verified against uploaded proof"
+          ],
+          "required_fields": {
+            "address_line_1": "House number, street",
+            "address_line_2": "Area, locality (optional)",
+            "city": "City name",
+            "state": "Province/state",
+            "country": "Saudi Arabia",
+            "postal_code": "5-digit pincode",
+            "address_type": "Permanent/Current"
+          },
+          "proof_of_address_documents": [
+            "Utility bill (electricity, water, gas) - within 3 months",
+            "Bank statement - within 3 months",
+            "Rental/lease agreement - current",
+            "Government-issued letter with address",
+            "Iqama for foreign residents",
+            "Property deed (if owner)"
+          ],
+          "document_requirements": [
+            "Must show your name (matching registration)",
+            "Must show complete address",
+            "Must be dated within last 3 months",
+            "Clear and readable image/PDF",
+            "All corners visible",
+            "No alterations or modifications"
+          ],
+          "faqs": [
+            {
+              "q": "Living with parents, no bills in my name?",
+              "a": "Upload parent's bill + family affidavit or use Iqama"
+            },
+            {
+              "q": "Just moved, no documents yet?",
+              "a": "Use rental agreement or wait until you receive utility bill"
+            },
+            {
+              "q": "Temporary address, what to do?",
+              "a": "Enter current temporary address and select 'Current' type"
+            },
+            {
+              "q": "Address proof rejected?",
+              "a": "Ensure document is recent, clear, and shows complete address"
+            }
+          ],
+          "screen_title": "Address Information",
+          "ui_elements": [
+            "Address line 1 input",
+            "Address line 2 input",
+            "City input/dropdown",
+            "State dropdown",
+            "Country display (Saudi Arabia)",
+            "Postal code input",
+            "Address type radio buttons",
+            "Upload proof button",
+            "Document preview",
+            "Next button"
+          ]
+        },
+        "pep_declaration": {
+          "name": "PEP Declaration",
+          "description": "Declare if you are a Politically Exposed Person",
+          "how_to": [
+            "Read PEP (Politically Exposed Person) definition",
+            "Answer: Are you a PEP?",
+            "Select 'Yes' if you are: Government official, Political party member, Senior government position, Immediate family of PEP, Close associate of PEP",
+            "Select 'No' if none of above apply",
+            "If Yes: Provide additional details: Your position/role, Organization name, Start date of position, Relationship to PEP (if family/associate)",
+            "If No: Simply tap 'No' and continue",
+            "Sign declaration digitally",
+            "Tap checkbox 'I declare the above is true'",
+            "Tap 'Submit'",
+            "Proceed to next step"
+          ],
+          "pep_definition": "A Politically Exposed Person (PEP) is someone who holds or has held a prominent public position, or their immediate family members and close associates. This includes government officials, political party leaders, senior executives of state-owned companies, and their relatives.",
+          "pep_categories": [
+            "Head of state or government",
+            "Senior politician or party official",
+            "Senior government official",
+            "Senior judicial officer",
+            "Senior military officer",
+            "Senior executive of state-owned company",
+            "Immediate family member of above",
+            "Close business associate of above"
+          ],
+          "additional_scrutiny": "PEP accounts undergo enhanced due diligence as per regulations. This is standard procedure and not discriminatory. Additional documents may be requested.",
+          "faqs": [
+            {
+              "q": "What if I'm not sure if I'm PEP?",
+              "a": "If in doubt, select Yes and provide details. Better to declare"
+            },
+            {
+              "q": "Will PEP status affect my account?",
+              "a": "No negative impact. Just additional verification required"
+            },
+            {
+              "q": "Family member is PEP, am I?",
+              "a": "Yes, immediate family (spouse, children, parents) are considered PEP"
+            },
+            {
+              "q": "Former position, still PEP?",
+              "a": "Usually yes for at least 1-2 years after leaving position"
+            }
+          ],
+          "screen_title": "PEP Declaration",
+          "ui_elements": [
+            "PEP definition text",
+            "Yes/No radio buttons",
+            "Position field (if Yes)",
+            "Organization field (if Yes)",
+            "Start date picker (if Yes)",
+            "Relationship field (if Yes)",
+            "Declaration checkbox",
+            "Submit button"
+          ]
+        },
+        "passcode_setup": {
+          "name": "Passcode Setup",
+          "description": "Create your transaction PIN and security settings",
+          "how_to": [
+            "Create 4-6 digit transaction PIN",
+            "Enter PIN in first field",
+            "Re-enter PIN in confirm field",
+            "PINs must match exactly",
+            "Avoid simple patterns: 1234, 0000, 1111",
+            "Avoid DOB or mobile number",
+            "Don't use easily guessable numbers",
+            "Set up biometric (optional but recommended): Enable fingerprint OR Enable face recognition",
+            "Test biometric works correctly",
+            "Set security question and answer",
+            "Choose from list: Mother's maiden name, First pet name, Birth city, First school, Other (custom)",
+            "Provide answer (remember it!)",
+            "Review all security settings",
+            "Tap 'Complete Setup'",
+            "PIN and security settings saved"
+          ],
+          "pin_requirements": [
+            "4-6 digits only",
+            "No letters or special characters",
+            "Cannot be: 1234, 4321, 0000, 1111, etc.",
+            "Cannot match: Mobile number, DOB, ID number",
+            "Must be different from last 3 PINs used",
+            "Strong PIN recommended for security"
+          ],
+          "biometric_options": [
+            "Fingerprint scan (if phone supports)",
+            "Face recognition (if phone supports)",
+            "Both fingerprint and face (most secure)",
+            "Skip for now (can enable later)"
+          ],
+          "security_questions": [
+            "What is your mother's maiden name?",
+            "What is the name of your first pet?",
+            "In which city were you born?",
+            "What is the name of your first school?",
+            "What is your favorite book?",
+            "Create your own question"
+          ],
+          "security_tips": [
+            "Never share PIN with anyone",
+            "Don't write PIN down",
+            "Change PIN regularly (every 3-6 months)",
+            "Enable biometric for convenience",
+            "Remember security answer - needed for PIN reset",
+            "Don't use same PIN for multiple accounts"
+          ],
+          "faqs": [
+            {
+              "q": "Forgot PIN, how to reset?",
+              "a": "Use Forgot PIN option, answer security question, create new PIN"
+            },
+            {
+              "q": "Biometric mandatory?",
+              "a": "No, optional. But highly recommended for convenience"
+            },
+            {
+              "q": "Can I change PIN later?",
+              "a": "Yes, in Security Settings anytime"
+            },
+            {
+              "q": "What if security answer forgotten?",
+              "a": "Contact support with ID proof for account recovery"
+            }
+          ],
+          "screen_title": "Set Security",
+          "ui_elements": [
+            "PIN input field (masked dots)",
+            "Confirm PIN field",
+            "PIN strength indicator",
+            "Show/Hide PIN toggle",
+            "Enable biometric toggle",
+            "Biometric test button",
+            "Security question dropdown",
+            "Security answer input",
+            "Complete button"
+          ]
+        },
+        "registration_completion": {
+          "name": "Registration Completion",
+          "description": "Final verification and account activation",
+          "how_to": [
+            "After all steps completed, application under review",
+            "System verifies: OTP verified, Privacy policy accepted, Customer type selected, Account type selected, ID documents uploaded, Personal information entered, Financial details provided, Address verified, PEP declaration submitted, PIN created",
+            "Verification process: Auto-verification for eNID (instant), Manual review for others (1-48 hours)",
+            "You receive notifications: SMS to registered mobile, Email to registered address",
+            "Verification status: Check in app under 'Profile' > 'Verification Status'",
+            "Once approved: Account activated, Full access granted, Welcome email sent, Tutorial offered",
+            "Set up additional features: Add bank account, Set up auto-pay, Add nominee, Enable notifications, Explore features",
+            "Fund your wallet to start using",
+            "You're ready to go!"
+          ],
+          "verification_checklist": [
+            "✓ Mobile number verified",
+            "✓ Email verified",
+            "✓ ID documents submitted",
+            "✓ Personal details complete",
+            "✓ Address verified",
+            "✓ Financial info provided",
+            "✓ PEP declaration submitted",
+            "✓ Security PIN set"
+          ],
+          "verification_timeline": {
+            "enid": "Instant - few minutes",
+            "nid": "1-24 hours",
+            "passport": "1-48 hours",
+            "visa": "2-48 hours (may need additional docs)"
+          },
+          "post_activation_steps": [
+            "Complete app tutorial",
+            "Add money to wallet (first top-up)",
+            "Link bank account",
+            "Set profile picture",
+            "Add nominee beneficiary",
+            "Enable transaction notifications",
+            "Explore app features",
+            "Make first transaction"
+          ],
+          "verification_statuses": {
+            "pending": "Application submitted, under review",
+            "in_review": "Documents being verified",
+            "approved": "Account activated successfully",
+            "rejected": "Issues found - resubmit required",
+            "additional_info_needed": "More documents requested"
+          },
+          "if_rejected": [
+            "Check rejection reason in email/app",
+            "Common reasons: Blurry documents, Expired ID, Name mismatch, Address proof issue",
+            "Tap 'Resubmit' in app",
+            "Upload correct/clear documents",
+            "Wait for re-verification",
+            "Contact support if unclear"
+          ],
+          "faqs": [
+            {
+              "q": "How long for verification?",
+              "a": "eNID: instant. Others: 1-48 hours"
+            },
+            {
+              "q": "Can I use app while pending?",
+              "a": "Limited access. Full features after approval"
+            },
+            {
+              "q": "Verification taking too long?",
+              "a": "Contact support with reference number"
+            },
+            {
+              "q": "Account rejected, try again?",
+              "a": "Yes, fix issues mentioned and resubmit"
+            }
+          ],
+          "screen_title": "Registration Complete",
+          "ui_elements": [
+            "Success checkmark icon",
+            "Registration status indicator",
+            "Verification progress tracker",
+            "Next steps checklist",
+            "Tutorial button",
+            "Add Money button",
+            "Explore Features button",
+            "Contact Support link"
+          ],
+          "welcome_message": "Welcome to ePurse! Your registration is complete. We're verifying your documents and will notify you once your account is fully activated. Meanwhile, explore the app and prepare for your digital wallet journey!"
+        }
+      }
+    }
+  }
+}

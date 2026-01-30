@@ -1,0 +1,5 @@
+# RAG System Requirements - All FREE
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+ollama>=0.1.6
+numpy>=1.24.3

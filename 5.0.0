@@ -1,0 +1,20 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting pocketsphinx
+  Using cached pocketsphinx-5.0.4.tar.gz (34.1 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting sounddevice (from pocketsphinx)
+  Using cached sounddevice-0.5.3-py3-none-win_amd64.whl.metadata (1.6 kB)
+Requirement already satisfied: CFFI>=1.0 in c:\users\syed mohammed umar\appdata\roaming\python\python314\site-packages (from sounddevice->pocketsphinx) (2.0.0)
+Requirement already satisfied: pycparser in c:\users\syed mohammed umar\appdata\roaming\python\python314\site-packages (from CFFI>=1.0->sounddevice->pocketsphinx) (2.23)
+Using cached sounddevice-0.5.3-py3-none-win_amd64.whl (364 kB)
+Building wheels for collected packages: pocketsphinx
+  Building wheel for pocketsphinx (pyproject.toml): started
+  Building wheel for pocketsphinx (pyproject.toml): finished with status 'error'
+Failed to build pocketsphinx
